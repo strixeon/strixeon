@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">STRIXEON: Applied Mobile AI &amp; Privacy-First Software Studio</title>
+<desc id="d">02 live products, 01 in stealth, 45 locales, 48.0 kHz audio pipeline, 100% on-device storage</desc>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181B" stroke-width="1"/></pattern>
+<radialGradient id="spot" gradientUnits="userSpaceOnUse" cx="165" cy="120" r="520"><stop offset="0" stop-color="#A1A1AA" stop-opacity=".26"/><stop offset=".4" stop-color="#71717A" stop-opacity=".09"/><stop offset="1" stop-color="#09090B" stop-opacity="0"/></radialGradient>
+<linearGradient id="word" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="92"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#F4F4F5"/><stop offset="1" stop-color="#A1A1AA"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A1A1AA"/><stop offset=".35" stop-color="#F4F4F5"/><stop offset=".6" stop-color="#D4D4D8"/><stop offset="1" stop-color="#71717A"/></linearGradient>
+<linearGradient id="left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#71717A"/><stop offset="1" stop-color="#27272A"/></linearGradient>
+<linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D4D4D8"/><stop offset=".45" stop-color="#71717A"/><stop offset="1" stop-color="#3F3F46"/></linearGradient>
+<linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F3F46"/><stop offset="1" stop-color="#18181B"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52525B"/><stop offset="1" stop-color="#18181B"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="320" rx="14"/></clipPath>
+<clipPath id="band"><rect x="-4" y="0" width="900" height="92"/></clipPath>
+<clipPath id="hole"><polygon points="109,92 137,64 193,64 221,92 193,120 137,120"/></clipPath><clipPath id="topc"><polygon points="73,92 119,46 211,46 257,92 211,138 119,138"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="320" fill="#09090B"/><rect width="1200" height="320" fill="url(#grid)"/><rect width="1200" height="320" fill="url(#spot)"/>
+<polygon points="73,92 119,138 119,224 73,178" fill="url(#left)"/>
+<polygon points="119,138 211,138 211,224 119,224" fill="url(#front)"/>
+<polygon points="211,138 257,92 257,178 211,224" fill="url(#right)"/>
+<g stroke="#F4F4F5" stroke-opacity=".10">
+<path d="M126.667 138v86"/>
+<path d="M134.333 138v86"/>
+<path d="M142 138v86"/>
+<path d="M149.667 138v86"/>
+<path d="M157.333 138v86"/>
+<path d="M165 138v86"/>
+<path d="M172.667 138v86"/>
+<path d="M180.333 138v86"/>
+<path d="M188 138v86"/>
+<path d="M195.667 138v86"/>
+<path d="M203.333 138v86"/>
+</g>
+<polygon points="73,92 119,46 211,46 257,92 211,138 119,138" fill="url(#top)"/>
+<g clip-path="url(#topc)" stroke="#FFFFFF" stroke-opacity=".20">
+<path d="M73 46H257"/>
+<path d="M73 51H257"/>
+<path d="M73 56H257"/>
+<path d="M73 61H257"/>
+<path d="M73 66H257"/>
+<path d="M73 71H257"/>
+<path d="M73 76H257"/>
+<path d="M73 81H257"/>
+<path d="M73 86H257"/>
+<path d="M73 91H257"/>
+<path d="M73 96H257"/>
+<path d="M73 101H257"/>
+<path d="M73 106H257"/>
+<path d="M73 111H257"/>
+<path d="M73 116H257"/>
+<path d="M73 121H257"/>
+<path d="M73 126H257"/>
+<path d="M73 131H257"/>
+<path d="M73 136H257"/>
+</g>
+<polygon points="109,92 137,64 193,64 221,92 193,120 137,120" fill="#09090B"/><g clip-path="url(#hole)">
+<polygon points="109,92 137,64 137,98 109,126" fill="url(#wall)" opacity="0.55"/>
+<polygon points="137,64 193,64 193,98 137,98" fill="url(#wall)" opacity="1"/>
+<polygon points="193,64 221,92 221,126 193,98" fill="url(#wall)" opacity="0.75"/>
+</g>
+<polygon points="109,92 137,64 193,64 221,92 193,120 137,120" fill="none" stroke="#F4F4F5" stroke-opacity=".55"/>
+<polyline points="73,92 119,138 211,138 257,92" fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="1.5"/>
+<path d="M119 138v86" stroke="#F4F4F5" stroke-opacity=".35"/>
+<path d="M211 138v86" stroke="#F4F4F5" stroke-opacity=".35"/>
+<path d="M73 92v86l46 46h92l46 -46v-86" fill="none" stroke="#A1A1AA" stroke-opacity=".45" stroke-linejoin="round"/>
+<g transform="translate(312 62)"><g clip-path="url(#band)" fill="none" stroke="url(#word)" stroke-width="18" stroke-miterlimit="8">
+<g transform="translate(0 0)"><path d="M84 9L24 9L9 24L9 31L24 46L60 46L75 61L75 68L60 83L0 83"/></g>
+<g transform="translate(106 0)"><path d="M0 9L84 9M42 9L42 92"/></g>
+<g transform="translate(212 0)"><path d="M9 92L9 9L60 9L75 24L75 35L60 50L9 50M35.28 50L77 98"/></g>
+<g transform="translate(318 0)"><path d="M9 0L9 92"/></g>
+<g transform="translate(358 0)"><path d="M4 -8L80 100M80 -8L4 100"/></g>
+<g transform="translate(464 0)"><path d="M78 9L9 9L9 83L78 83M9 46L70 46"/></g>
+<g transform="translate(564 0)"><path d="M24 9L60 9L75 24L75 68L60 83L24 83L9 68L9 24Z"/></g>
+<g transform="translate(670 0)"><path d="M9 92L9 0M10 -6L74 98M75 92L75 0"/></g>
+</g></g>
+<text x="312" y="197" fill="#D4D4D8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" textLength="754" lengthAdjust="spacing">APPLIED MOBILE AI &amp; PRIVACY-FIRST SOFTWARE STUDIO</text>
+<rect x="65.4" y="256.5" width="196.8" height="36" rx="18" fill="#111113" stroke="#3F3F46"/><circle cx="84.4" cy="274.5" r="3" fill="#F4F4F5"/>
+<text x="96.4" y="279.7" fill="#E4E4E7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" textLength="148.8" lengthAdjust="spacingAndGlyphs">02 LIVE PRODUCTS</text>
+<rect x="274.2" y="256.5" width="168.9" height="36" rx="18" fill="#111113" stroke="#3F3F46"/><circle cx="293.2" cy="274.5" r="3" fill="#71717A"/>
+<text x="305.2" y="279.7" fill="#E4E4E7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" textLength="120.9" lengthAdjust="spacingAndGlyphs">01 IN STEALTH</text>
+<rect x="455.1" y="256.5" width="141.0" height="36" rx="18" fill="#111113" stroke="#3F3F46"/><circle cx="474.1" cy="274.5" r="3" fill="#F4F4F5"/>
+<text x="486.1" y="279.7" fill="#E4E4E7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" textLength="93.0" lengthAdjust="spacingAndGlyphs">45 LOCALES</text>
+<rect x="608.1" y="256.5" width="261.9" height="36" rx="18" fill="#111113" stroke="#3F3F46"/><circle cx="627.1" cy="274.5" r="3" fill="#F4F4F5"/>
+<text x="639.1" y="279.7" fill="#E4E4E7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" textLength="213.9" lengthAdjust="spacingAndGlyphs">48.0 kHz AUDIO PIPELINE</text>
+<rect x="882.0" y="256.5" width="252.6" height="36" rx="18" fill="#111113" stroke="#3F3F46"/><circle cx="901.0" cy="274.5" r="3" fill="#F4F4F5"/>
+<text x="913.0" y="279.7" fill="#E4E4E7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" textLength="204.6" lengthAdjust="spacingAndGlyphs">100% ON-DEVICE STORAGE</text>
+</g><rect x=".5" y=".5" width="1199" height="319" rx="13.5" fill="none" stroke="#27272A"/></svg>
