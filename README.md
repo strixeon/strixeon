@@ -75,3 +75,14 @@ STATUS: ACTIVE R&D // TARGET: 2027
 **`2026.12`** — Ingestas acoustic pipeline & iPhone Duo layout
 
 **`2026.11`** — SynapseQuit 45-language localization & stealth check-ins
+
+<br>
+
+## Founder
+
+**Founder & Lead Developer — Strixeon · Miami, FL**
+
+Building privacy-first consumer mobile apps at the intersection of native UI craft, edge audio processing, and sub-second AI inference. Currently developing [Ingestas](https://ingestas.app), [SynapseQuit](https://synapsequit.app), and Project 03.
+
+- **Studio:** [strixeon.com](https://strixeon.com)
+- **Contact:** [help@strixeon.com](mailto:help@strixeon.com)
