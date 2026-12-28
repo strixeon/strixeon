@@ -205,6 +205,6 @@ English · Español · Français · Deutsch · Português · Italiano · Türkç
 ---
 
 <p align="center">
-  <a href="mailto:hello@strixeon.com"><b>hello@strixeon.com</b></a><br>
+  <a href="mailto:help@strixeon.com"><b>help@strixeon.com</b></a><br>
   <sub>© 2026 Strixeon</sub>
 </p>
