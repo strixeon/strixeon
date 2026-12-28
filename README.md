@@ -8,7 +8,7 @@
 
 Strixeon builds tactile, low-latency, privacy-first AI tools for mobile. Each one does a single job quickly, keeps its records on your phone, and stays out of the way.
 
-| | |
+| Studio | Spec |
 | :--- | :--- |
 | **Active Products** | 02 Live (Ingestas, SynapseQuit) · 01 In Stealth (Project 03) |
 | **Target Platforms** | iOS 17+ · iPadOS · Android 14+ |
