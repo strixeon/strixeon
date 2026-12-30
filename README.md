@@ -74,7 +74,8 @@ Then open `localhost:3305` and allow the microphone.
 
 ## Founder
 
-**Founder & Lead Developer — Strixeon · Miami, FL**
+**Salvatore Scelta**<br>
+Founder, Lead Developer & CEO — Strixeon · Miami, FL
 
 Building on-device AI that turns voice into action. Currently developing [Kinetix](https://github.com/strixeon/kinetix).
 
