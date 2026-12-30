@@ -1,7 +1,7 @@
 <img src="./assets/header-banner.svg" width="100%" alt="Strixeon" />
 
 <p align="center">
-  <a href="https://strixeon.pages.dev">Website</a> · <a href="https://github.com/strixeon/kinetix">Kinetix on GitHub</a> · <a href="mailto:help@strixeon.com">help@strixeon.com</a>
+  <a href="https://strixeon.pages.dev">Website</a> · <a href="https://github.com/strixeon/kinetix">Kinetix on GitHub</a> · <a href="mailto:slv.scelta@gmail.com">slv.scelta@gmail.com</a>
 </p>
 
 <br>
@@ -80,4 +80,4 @@ Founder, Lead Developer & CEO — Strixeon · Miami, FL
 Building on-device AI that turns voice into action. Currently developing [Kinetix](https://github.com/strixeon/kinetix).
 
 - **Website:** [strixeon.pages.dev](https://strixeon.pages.dev)
-- **Contact:** [help@strixeon.com](mailto:help@strixeon.com)
+- **Contact:** [slv.scelta@gmail.com](mailto:slv.scelta@gmail.com)
