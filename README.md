@@ -1,80 +1,74 @@
 <img src="./assets/header-banner.svg" width="100%" alt="Strixeon" />
 
 <p align="center">
-  <a href="https://strixeon.com">strixeon.com</a> · <a href="https://ingestas.app">ingestas.app</a> · <a href="https://synapsequit.app">synapsequit.app</a> · <a href="mailto:help@strixeon.com">help@strixeon.com</a>
+  <a href="https://strixeon.pages.dev">Website</a> · <a href="https://github.com/strixeon/kinetix">Kinetix on GitHub</a> · <a href="mailto:help@strixeon.com">help@strixeon.com</a>
 </p>
 
 <br>
 
-Strixeon builds tactile, low-latency, privacy-first AI tools for mobile. Each one does a single job quickly, keeps its records on your phone, and stays out of the way.
+Strixeon builds local-first AI. Our product is [**Kinetix**](https://github.com/strixeon/kinetix), an open-source engine that turns speech and vocal stress into tasks, deadlines and ready-to-send drafts, on your own computer.
 
-| Studio | Spec |
+| Kinetix | Spec |
 | :--- | :--- |
-| **Active Products** | 02 Active (Ingestas, SynapseQuit) · 01 In Stealth (Project 03) |
-| **Target Platforms** | iOS 17+ · Android 14+ |
-| **Audio & AI Pipeline** | 48.0 kHz Acoustic Capture · Sub-Second Groq Inference |
-| **Global Reach** | 45 Languages Localized |
-| **Privacy Model** | No Sign-Up Required · Local-First Storage · Optional Backup |
+| **Runs on** | Your own Mac, about 8 GB of free memory |
+| **Models** | Whisper small.en for speech · Gemma 4 through Ollama for sorting |
+| **Accounts and API keys** | 0 |
+| **Saved recordings** | 0 |
+| **Language** | English |
+| **License** | MIT |
 
 <br>
 
-## Products
-
-### `01` / [Ingestas](https://ingestas.app) — Voice-First Macro & Protein Tracking
-
-Hold one button and describe what you ate. Ingestas breaks the meal into foods and works out protein, calories, carbs, fat and fiber for each. To fix something, say or type what changed ("it was three eggs") and the meal is worked out again.
+## How it works
 
 ```mermaid
 graph LR
-    A["48.0 kHz<br/>Acoustic Capture"] --> B["Edge Relay"]
-    B --> C["Groq Speech-to-Text<br/>& Parsing"]
-    C --> D["Macro & Fiber<br/>Engine"]
-    D --> E["On-Device<br/>Local Storage"]
+    A["Mic / 30s<br/>RAM loop"] --> B["Whisper +<br/>acoustic stress"]
+    B --> C["Gemma 4<br/>locked to a schema"]
+    C --> D["Validation<br/>and dates"]
+    D --> E["Action deck"]
 ```
 
-- **iPhone Duo:** unfold it and your day sits beside your meals.
-- **Quick-Keys:** saved meals log in one tap, even offline.
-- **Relay:** passes a recording on to be read and does not save it.
-- **Finishes:** Studio Silver · Stealth Titanium · Cobalt Night · Brushed Steel · Crimson Spec
+- **It hears how you say it.** Kinetix measures each word's loudness, pitch and length against the rest of the sentence. Lean on a word and its task moves up.
+- **Memory without surveillance.** Rewind keeps the last 30 seconds of sound in memory, in a loop that overwrites itself. It is never written to disk.
+- **Deterministic guardrails.** Gemma 4 fills in a strict JSON schema. Ordinary code then checks the reply, works out the dates and settles which city you meant.
 
 <br>
 
-### `02` / [SynapseQuit](https://synapsequit.app) — Behavioral Reset & Late-Night Companion
+## Measured, not promised
 
-One tap starts a reset of up to five minutes, built to interrupt a late-night habit loop while it is happening. Breathing begins at once, with your own reason on screen, followed by grounding steps and a clear next move.
+On an Apple M5 with 16 GB of memory and the model already loaded:
 
-- **Box Breathing & Soundscapes:** 1, 2, 3 or 5 minutes, over Rain · Waves · Brown Noise.
-- **Stealth Lock-Screen Scheduling:** reminders are set on the device around your hardest hours and never name the habit.
-- **AI Coach Guardrails:** optional, asks before sending anything, rate-limited, and runs on Groq with zero data retention. It is not a therapist.
-- **Zero-Account On-Device Storage:** plan, streak and check-ins stay on your phone unless you turn on backup.
-- **45-Language Localization:** includes right-to-left Arabic and Hebrew.
+| | |
+| :--- | :--- |
+| **~0.5s** | Speech to text, for a short request |
+| **0.8–1.6s** | First card, from text. About 3s after you stop talking |
+| **95%** | City names heard correctly, 801 of 840 across 420 cities |
+
+City names were tested with two synthetic voices. Real people haven't been measured yet. [Full method and numbers](https://github.com/strixeon/kinetix#performance)
 
 <br>
 
-### `03` / Project 03 — In Stealth (2027)
+## What goes online
 
-```text
-$ strixeon status project-03
-STATUS: ACTIVE R&D // TARGET: 2027
+Only live lookups, such as flights or weather, and only when you ask for one. If neither Whisper nor Gemma can transcribe, your browser's own speech recognition steps in and may send your voice to its maker. The status bar says so when that happens.
+
+<br>
+
+## Run it
+
+You need [Node 22](https://nodejs.org), [Ollama](https://ollama.com) and [Homebrew](https://brew.sh).
+
+```bash
+brew install whisper-cpp ffmpeg
+curl -L --create-dirs -o ~/.whisper/ggml-small.en.bin \
+  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.en.bin
+ollama pull gemma4:12b
+git clone https://github.com/strixeon/kinetix
+cd kinetix && npm start
 ```
 
-<br>
-
-## Engineering Principles
-
-**Local-First Privacy.** The phone holds the record. The network is used to answer a request, not to collect one.
-
-**Sub-Second AI Pipelines.** Short paths, small payloads and fast models, so the answer arrives while the thought is still fresh.
-
-**Tactile Industrial UI.** One primary control, clear readouts, and surfaces that behave like instruments.
-
-<br>
-
-## Shipping Log
-
-**`2026.12`** — Ingestas acoustic pipeline & iPhone Duo layout
-
-**`2026.11`** — SynapseQuit 45-language localization & stealth check-ins
+Then open `localhost:3305` and allow the microphone.
 
 <br>
 
@@ -82,7 +76,7 @@ STATUS: ACTIVE R&D // TARGET: 2027
 
 **Founder & Lead Developer — Strixeon · Miami, FL**
 
-Building privacy-first consumer mobile apps at the intersection of native UI craft, edge audio processing, and sub-second AI inference. Currently developing [Ingestas](https://ingestas.app), [SynapseQuit](https://synapsequit.app), and Project 03.
+Building on-device AI that turns voice into action. Currently developing [Kinetix](https://github.com/strixeon/kinetix).
 
-- **Studio:** [strixeon.com](https://strixeon.com)
+- **Website:** [strixeon.pages.dev](https://strixeon.pages.dev)
 - **Contact:** [help@strixeon.com](mailto:help@strixeon.com)
